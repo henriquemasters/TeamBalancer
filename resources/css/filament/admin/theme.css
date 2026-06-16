@@ -1,0 +1,106 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+@import '../../fonts/gotham.css';
+
+@source '../../../../app/Filament/**/*.php';
+@source '../../../../resources/views/filament/**/*.blade.php';
+@source '../../../../resources/views/**/*.blade.php';
+@source '../../../../vendor/filament/**/*.blade.php';
+
+:root {
+    --font-family: 'Gotham', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-primary: #00133b;
+    --color-secondary: #243882;
+    --color-dark: #282b34;
+    --color-gray: #bcbcbc;
+    --color-white: #ffffff;
+}
+
+.fi-body {
+    font-family: 'Gotham', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* Topbar customizada */
+.fi-topbar {
+    background-color: var(--color-primary) !important;
+}
+
+.dark .fi-topbar {
+    background-color: var(--color-dark) !important;
+}
+
+/* Substitui o ícone do botão de abrir sidebar por texto */
+button.fi-topbar-open-sidebar-btn {
+    width: auto !important;
+    min-width: 56px;
+    padding-inline: 10px !important;
+}
+
+button.fi-topbar-open-sidebar-btn .fi-icon,
+button.fi-topbar-open-sidebar-btn svg {
+    display: none !important;
+}
+
+button.fi-topbar-open-sidebar-btn::after {
+    content: 'MENU';
+    color: var(--color-white);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1;
+}
+
+/* Sidebar customizada */
+.fi-sidebar,
+.fi-sidebar-header,
+.fi-sidebar-nav,
+.fi-sidebar-footer {
+    background-color: var(--color-dark) !important;
+    color: var(--color-white) !important;
+}
+
+/* Links e labels de navegação no light mode */
+.fi-sidebar-nav .fi-sidebar-item-label,
+.fi-sidebar-nav .fi-sidebar-group-label {
+    color: var(--color-white) !important;
+}
+
+.fi-sidebar-nav .fi-sidebar-item-btn:hover {
+    background-color: var(--color-secondary) !important;
+}
+
+/* Estado ativo no light mode */
+.fi-sidebar-nav .fi-sidebar-item.fi-active > .fi-sidebar-item-btn {
+    background-color: var(--color-primary) !important;
+    color: var(--color-white) !important;
+}
+
+.fi-sidebar-nav .fi-sidebar-item.fi-active > .fi-sidebar-item-btn .fi-sidebar-item-label,
+.fi-sidebar-nav .fi-sidebar-item.fi-active > .fi-sidebar-item-btn .fi-sidebar-item-icon {
+    color: var(--color-white) !important;
+}
+
+/* Dark mode */
+.dark .fi-sidebar,
+.dark .fi-sidebar-header,
+.dark .fi-sidebar-nav,
+.dark .fi-sidebar-footer {
+    background-color: var(--color-primary) !important;
+    color: var(--color-white) !important;
+}
+
+.dark .fi-sidebar-nav .fi-sidebar-item-btn:hover {
+    background-color: var(--color-secondary) !important;
+}
+
+.dark .fi-sidebar-nav .fi-sidebar-item.fi-active > .fi-sidebar-item-btn {
+    background-color: var(--color-secondary) !important;
+    color: var(--color-white) !important;
+}
+
+.dark .fi-sidebar-nav .fi-sidebar-item.fi-active > .fi-sidebar-item-btn .fi-sidebar-item-label,
+.dark .fi-sidebar-nav .fi-sidebar-item.fi-active > .fi-sidebar-item-btn .fi-sidebar-item-icon {
+    color: var(--color-white) !important;
+}
